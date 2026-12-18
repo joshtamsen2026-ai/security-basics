@@ -1,0 +1,20 @@
+[project]
+name = "security-basics"
+version = "1.0.0"
+description = "FastAPI hardening: CORS, rate limiting, input sanitization, safe SQL."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+# Linting and type checking target the oldest supported Python (3.10).
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.10"

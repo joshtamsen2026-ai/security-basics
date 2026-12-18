@@ -1,0 +1,21 @@
+[project]
+name = "background-tasks"
+version = "1.0.0"
+description = "FastAPI BackgroundTasks demonstration: report generation and notifications."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+# Linting and type checking target the oldest supported Python (3.10), so no
+# tool suggests features (such as datetime.UTC) that would break on 3.10.
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
